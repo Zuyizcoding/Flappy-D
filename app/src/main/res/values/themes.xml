@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FlappyD" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/sky_blue</item>
+        <item name="android:statusBarColor">@color/sky_dark</item>
+    </style>
+
+    <style name="Theme.FlappyD.Fullscreen" parent="Theme.FlappyD">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>

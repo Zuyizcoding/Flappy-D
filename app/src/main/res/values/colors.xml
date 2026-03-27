@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sky_blue">#87CEEB</color>
+    <color name="sky_dark">#2E4A6A</color>
+    <color name="pipe_green">#5CB85C</color>
+    <color name="pipe_dark">#3D8B40</color>
+    <color name="ground_brown">#8B6914</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="btn_play">#4CAF50</color>
+    <color name="btn_ai">#2196F3</color>
+    <color name="overlay_dark">#A0000000</color>
+    <color name="score_text">#FFFFFF</color>
+    <color name="title_yellow">#FFD700</color>
+</resources>

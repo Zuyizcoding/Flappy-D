@@ -1,0 +1,35 @@
+# Android / IntelliJ
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/modules/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# App-specific
+app/build/
+*.apk
+*.bundle
+
+# Python (NEAT)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+neat_python/train_log.txt
+neat_python/neat-checkpoint-*
+
+# Backup files
+*.bak
+_java_backup/
